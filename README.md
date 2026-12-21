@@ -4,6 +4,8 @@ A free Android launcher with a soft UI (neumorphism) design, a floating app draw
 
 Version 2 is a separate app from SL Launcher v1 (package `com.sllauncher.pro`), so both can be installed side by side.
 
+**Website:** https://slpro.pages.dev
+
 **Download the latest test build:** https://github.com/Sammyleumas/SL-LAUNCHER-Pro-v2/releases/download/sl-launcher-pro-latest/SL-Launcher-Pro-test.apk
 
 Status and what's included: [`docs/V2-STATUS.md`](docs/V2-STATUS.md).
